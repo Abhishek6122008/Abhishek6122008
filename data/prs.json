@@ -1,0 +1,374 @@
+{
+  "merged": [
+    {
+      "repo": "apache/fineract",
+      "number": 6884,
+      "title": "FINERACT-3209: Document DateParam values as strings in the OpenAPI spec",
+      "url": "https://github.com/apache/fineract/pull/6884",
+      "draft": false,
+      "date": "2026-11-28"
+    },
+    {
+      "repo": "apache/fesod",
+      "number": 1363,
+      "title": "docs(website): update download page title for the TLP graduation (#1346)",
+      "url": "https://github.com/apache/fesod/pull/1363",
+      "draft": false,
+      "date": "2026-11-27"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6972,
+      "title": "FINERACT-3308: Give the E2E event polling delay and interval their own environment variables",
+      "url": "https://github.com/apache/fineract/pull/6972",
+      "draft": false,
+      "date": "2026-11-20"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6971,
+      "title": "FINERACT-3307: Give the JMS producer thread pool its own environment variables",
+      "url": "https://github.com/apache/fineract/pull/6971",
+      "draft": false,
+      "date": "2026-11-20"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 266,
+      "title": "chore(deps): point Dependabot at frontend/ and consumer/",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/266",
+      "draft": false,
+      "date": "2026-11-20"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6965,
+      "title": "FINERACT-3077: Type safe query: SQL 036",
+      "url": "https://github.com/apache/fineract/pull/6965",
+      "draft": false,
+      "date": "2026-11-20"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6954,
+      "title": "FINERACT-3122: Introduce account transfer service interfaces in fineract-core",
+      "url": "https://github.com/apache/fineract/pull/6954",
+      "draft": false,
+      "date": "2026-11-20"
+    },
+    {
+      "repo": "apache/fineract-business-intelligence",
+      "number": 131,
+      "title": "docs: describe client_hash as keyed HMAC-SHA256, not MD5",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/131",
+      "draft": false,
+      "date": "2026-11-20"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 267,
+      "title": "chore(deps): bump Angular to 22.2 and Spring Boot to 4.0.9",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/267",
+      "draft": false,
+      "date": "2026-11-19"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 262,
+      "title": "scheduledtransfers: run the beneficiary guard's flag-off and race cases on a second BFF",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/262",
+      "draft": false,
+      "date": "2026-11-16"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 264,
+      "title": "scheduledtransfers: add the Angular screens and Playwright coverage",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/264",
+      "draft": false,
+      "date": "2026-11-14"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 256,
+      "title": "scheduledtransfers: guard beneficiary delete and limit changes",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/256",
+      "draft": false,
+      "date": "2026-11-13"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 251,
+      "title": "scheduledtransfers: cancel a scheduled transfer",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/251",
+      "draft": false,
+      "date": "2026-11-12"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 247,
+      "title": "scheduledtransfers: list active scheduled transfers and their run history",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/247",
+      "draft": false,
+      "date": "2026-11-11"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 246,
+      "title": "scheduledtransfers: set up weekly and monthly transfers as Fineract standing instructions",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/246",
+      "draft": false,
+      "date": "2026-11-11"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 245,
+      "title": "fix(transfers): return the transfer id from confirm, not its details id",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/245",
+      "draft": false,
+      "date": "2026-11-09"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 244,
+      "title": "infrastructure: add StandingInstructionFineractClient adapter for standing instruction calls",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/244",
+      "draft": false,
+      "date": "2026-11-08"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 238,
+      "title": "chore: sync vendored Fineract spec with develop and pin matching image",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/238",
+      "draft": false,
+      "date": "2026-11-08"
+    },
+    {
+      "repo": "apache/fineract-consumer-facing",
+      "number": 237,
+      "title": "docs(audit): describe the per-call query flag check",
+      "url": "https://github.com/apache/fineract-consumer-facing/pull/237",
+      "draft": false,
+      "date": "2026-11-08"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6826,
+      "title": "FINERACT-3121: Move account transfers into a fineract-account-transfer module",
+      "url": "https://github.com/apache/fineract/pull/6826",
+      "draft": false,
+      "date": "2026-11-05"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6825,
+      "title": "FINERACT-3174: Move the savings interest calculation out of SavingsAccount",
+      "url": "https://github.com/apache/fineract/pull/6825",
+      "draft": false,
+      "date": "2026-11-05"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6817,
+      "title": "FINERACT-3047: Share the savings interest rules and reverse stored entries",
+      "url": "https://github.com/apache/fineract/pull/6817",
+      "draft": false,
+      "date": "2026-11-05"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6811,
+      "title": "FINERACT-3032: Link the two periods of the overdraft interest split",
+      "url": "https://github.com/apache/fineract/pull/6811",
+      "draft": false,
+      "date": "2026-11-04"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6620,
+      "title": "FINERACT-2916: Fail interest jobs when a worker thread fails",
+      "url": "https://github.com/apache/fineract/pull/6620",
+      "draft": false,
+      "date": "2026-11-04"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6782,
+      "title": "FINERACT-3017: Compound both parts of the overdraft interest split together",
+      "url": "https://github.com/apache/fineract/pull/6782",
+      "draft": false,
+      "date": "2026-11-03"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6763,
+      "title": "FINERACT-3010: Add an agent skill for database changes",
+      "url": "https://github.com/apache/fineract/pull/6763",
+      "draft": false,
+      "date": "2026-11-03"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6761,
+      "title": "FINERACT-2909: Split job interest postings that pay down an overdraft",
+      "url": "https://github.com/apache/fineract/pull/6761",
+      "draft": false,
+      "date": "2026-11-03"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6762,
+      "title": "FINERACT-3011: Keep gradlew and scripts executable in the source release",
+      "url": "https://github.com/apache/fineract/pull/6762",
+      "draft": false,
+      "date": "2026-10-29"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6618,
+      "title": "FINERACT-2914: Run standing instructions on the last day of shorter months",
+      "url": "https://github.com/apache/fineract/pull/6618",
+      "draft": false,
+      "date": "2026-10-29"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6694,
+      "title": "FINERACT-2970: Add an agent skill for testing changes",
+      "url": "https://github.com/apache/fineract/pull/6694",
+      "draft": false,
+      "date": "2026-10-28"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6642,
+      "title": "FINERACT-2942: Point agents at the fineract-command migration guide and reference features",
+      "url": "https://github.com/apache/fineract/pull/6642",
+      "draft": false,
+      "date": "2026-10-27"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6595,
+      "title": "FINERACT-2903: Add CI check for Liquibase changelog registration",
+      "url": "https://github.com/apache/fineract/pull/6595",
+      "draft": false,
+      "date": "2026-10-27"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6421,
+      "title": "FINERACT-2400: Transfer available savings balance when a standing instruction cannot be covered in full",
+      "url": "https://github.com/apache/fineract/pull/6421",
+      "draft": false,
+      "date": "2026-10-26"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6174,
+      "title": "FINERACT-2705: Resolve cash-based GL accounts in savings interest posting job",
+      "url": "https://github.com/apache/fineract/pull/6174",
+      "draft": false,
+      "date": "2026-10-26"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6641,
+      "title": "FINERACT-2941: Forbid the legacy command API in packages migrated to fineract-command",
+      "url": "https://github.com/apache/fineract/pull/6641",
+      "draft": false,
+      "date": "2026-10-19"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6619,
+      "title": "FINERACT-2915: Page Recalculate Interest For Loans by the last fetched loan id",
+      "url": "https://github.com/apache/fineract/pull/6619",
+      "draft": false,
+      "date": "2026-10-19"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6149,
+      "title": "FINERACT-2694: Return validation errors instead of 500 NPE when type parameters are omitted",
+      "url": "https://github.com/apache/fineract/pull/6149",
+      "draft": false,
+      "date": "2026-08-25"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6124,
+      "title": "FINERACT-1950: Global configuration to disallow backdated transactions",
+      "url": "https://github.com/apache/fineract/pull/6124",
+      "draft": false,
+      "date": "2026-08-25"
+    },
+    {
+      "repo": "apache/fineract-backoffice-ui",
+      "number": 337,
+      "title": "ci: add signed commit verification check",
+      "url": "https://github.com/apache/fineract-backoffice-ui/pull/337",
+      "draft": false,
+      "date": "2026-08-12"
+    },
+    {
+      "repo": "Apicurio/apicurio-registry",
+      "number": 9284,
+      "title": "fix(app): declare default for apicurio.storage.kind and align @Info metadata",
+      "url": "https://github.com/Apicurio/apicurio-registry/pull/9284",
+      "draft": false,
+      "date": "2026-08-11"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6114,
+      "title": "FINERACT-2676: Escape survey table name instead of binding it as a JDBC parameter",
+      "url": "https://github.com/apache/fineract/pull/6114",
+      "draft": false,
+      "date": "2026-07-10"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6080,
+      "title": "FINERACT-2673: Return 404 instead of 500 when audit entry is not found",
+      "url": "https://github.com/apache/fineract/pull/6080",
+      "draft": false,
+      "date": "2026-07-09"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6076,
+      "title": "FINERACT-2671: Return 404 instead of 500 when family member or GSIM account is not found",
+      "url": "https://github.com/apache/fineract/pull/6076",
+      "draft": false,
+      "date": "2026-07-03"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 6047,
+      "title": "FINERACT-2663: Fix compiler deprecation warnings in core, security, p\u2026",
+      "url": "https://github.com/apache/fineract/pull/6047",
+      "draft": false,
+      "date": "2026-07-02"
+    }
+  ],
+  "open": [
+    {
+      "repo": "apache/fineract",
+      "number": 7088,
+      "title": "FINERACT-3345: Document who reviews pull requests and how bots must be marked",
+      "url": "https://github.com/apache/fineract/pull/7088",
+      "draft": false,
+      "date": "2026-11-28"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 7063,
+      "title": "FINERACT-3335: Send webhooks for every command in the new command processing",
+      "url": "https://github.com/apache/fineract/pull/7063",
+      "draft": false,
+      "date": "2026-11-27"
+    }
+  ]
+}

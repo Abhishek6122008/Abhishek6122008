@@ -36,10 +36,11 @@ jobs:
           python fetch_contributions.py
           python fetch_profile.py
           python fetch_leetcode.py
+          python fetch_prs.py
       - name: Render SVGs
         working-directory: scripts
         run: python render_all.py
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh profile art [skip ci]"
-          file_pattern: "data/*.json *.svg"
+          file_pattern: "data/*.json *.svg README.md"
