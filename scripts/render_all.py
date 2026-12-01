@@ -4,8 +4,9 @@ import render_header_svg
 import render_heatmap_svg
 import render_info_card
 import render_leetcode_svg
+import render_oss_prs_svg
 import render_skyline_svg
 import render_tech_sphere_svg
 
-for mod in (render_header_svg, render_info_card, render_globe_svg, render_tech_sphere_svg, render_leetcode_svg, render_skyline_svg, render_heatmap_svg):
+for mod in (render_header_svg, render_info_card, render_globe_svg, render_tech_sphere_svg, render_leetcode_svg, render_oss_prs_svg, render_skyline_svg, render_heatmap_svg):
     mod.main()
