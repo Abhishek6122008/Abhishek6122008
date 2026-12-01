@@ -1,6 +1,14 @@
 {
   "merged": [
     {
+      "repo": "UditAnand85/DevOps-CI-CD-Capstone_Project",
+      "number": 2,
+      "title": "Add README and MIT license",
+      "url": "https://github.com/UditAnand85/DevOps-CI-CD-Capstone_Project/pull/2",
+      "draft": false,
+      "date": "2026-12-01"
+    },
+    {
       "repo": "apache/fineract",
       "number": 6884,
       "title": "FINERACT-3209: Document DateParam values as strings in the OpenAPI spec",
