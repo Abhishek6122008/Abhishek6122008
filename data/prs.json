@@ -363,6 +363,14 @@
   ],
   "open": [
     {
+      "repo": "Apicurio/apicurio-registry",
+      "number": 11572,
+      "title": "fix(graphql): track block strings correctly when finding #import lines",
+      "url": "https://github.com/Apicurio/apicurio-registry/pull/11572",
+      "draft": false,
+      "date": "2026-12-01"
+    },
+    {
       "repo": "apache/fineract",
       "number": 7088,
       "title": "FINERACT-3345: Document who reviews pull requests and how bots must be marked",
