@@ -6,20 +6,20 @@
   "stars": 5,
   "languages": {
     "Jupyter Notebook": 2971176,
-    "Java": 1037676,
+    "Java": 1100636,
     "JavaScript": 823611,
-    "Python": 503116,
+    "Python": 563432,
     "Dart": 322435,
     "HTML": 140671,
+    "Shell": 85224,
     "C++": 58922,
     "CMake": 49081,
-    "Shell": 45552,
     "Kotlin": 38927,
     "C": 32709,
     "Dockerfile": 12104,
+    "PLpgSQL": 5823,
     "CSS": 5367,
     "Swift": 4417,
-    "PLpgSQL": 4238,
     "Objective-C": 76
   }
 }
