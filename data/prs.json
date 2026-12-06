@@ -1,6 +1,14 @@
 {
   "merged": [
     {
+      "repo": "apache/fineract",
+      "number": 7088,
+      "title": "FINERACT-3345: Document who reviews pull requests and how bots must be marked",
+      "url": "https://github.com/apache/fineract/pull/7088",
+      "draft": false,
+      "date": "2026-12-06"
+    },
+    {
       "repo": "UditAnand85/DevOps-CI-CD-Capstone_Project",
       "number": 2,
       "title": "Add README and MIT license",
@@ -363,20 +371,36 @@
   ],
   "open": [
     {
+      "repo": "apache/fineract",
+      "number": 7200,
+      "title": "FINERACT-3403: CONTRIBUTORS.md follow-ups",
+      "url": "https://github.com/apache/fineract/pull/7200",
+      "draft": false,
+      "date": "2026-12-06"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 7199,
+      "title": "FINERACT-3378: Fix seeded reports that differ on PostgreSQL",
+      "url": "https://github.com/apache/fineract/pull/7199",
+      "draft": false,
+      "date": "2026-12-06"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 7196,
+      "title": "FINERACT-3377: Use the tenant's time for NOW() in report SQL",
+      "url": "https://github.com/apache/fineract/pull/7196",
+      "draft": false,
+      "date": "2026-12-06"
+    },
+    {
       "repo": "Apicurio/apicurio-registry",
       "number": 11572,
       "title": "fix(graphql): track block strings correctly when finding #import lines",
       "url": "https://github.com/Apicurio/apicurio-registry/pull/11572",
       "draft": false,
       "date": "2026-12-01"
-    },
-    {
-      "repo": "apache/fineract",
-      "number": 7088,
-      "title": "FINERACT-3345: Document who reviews pull requests and how bots must be marked",
-      "url": "https://github.com/apache/fineract/pull/7088",
-      "draft": false,
-      "date": "2026-11-28"
     },
     {
       "repo": "apache/fineract",
