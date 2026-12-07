@@ -2,6 +2,22 @@
   "merged": [
     {
       "repo": "apache/fineract",
+      "number": 7200,
+      "title": "FINERACT-3403: CONTRIBUTORS.md follow-ups",
+      "url": "https://github.com/apache/fineract/pull/7200",
+      "draft": false,
+      "date": "2026-12-07"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 7196,
+      "title": "FINERACT-3377: Use the tenant's time for NOW() in report SQL",
+      "url": "https://github.com/apache/fineract/pull/7196",
+      "draft": false,
+      "date": "2026-12-07"
+    },
+    {
+      "repo": "apache/fineract",
       "number": 7088,
       "title": "FINERACT-3345: Document who reviews pull requests and how bots must be marked",
       "url": "https://github.com/apache/fineract/pull/7088",
@@ -371,26 +387,18 @@
   ],
   "open": [
     {
-      "repo": "apache/fineract",
-      "number": 7200,
-      "title": "FINERACT-3403: CONTRIBUTORS.md follow-ups",
-      "url": "https://github.com/apache/fineract/pull/7200",
+      "repo": "apache/fineract-business-intelligence",
+      "number": 152,
+      "title": "feat(migration): add MariaDB/MySQL to PostgreSQL migration scripts and guide (#151)",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/152",
       "draft": false,
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     {
       "repo": "apache/fineract",
       "number": 7199,
       "title": "FINERACT-3378: Fix seeded reports that differ on PostgreSQL",
       "url": "https://github.com/apache/fineract/pull/7199",
-      "draft": false,
-      "date": "2026-12-06"
-    },
-    {
-      "repo": "apache/fineract",
-      "number": 7196,
-      "title": "FINERACT-3377: Use the tenant's time for NOW() in report SQL",
-      "url": "https://github.com/apache/fineract/pull/7196",
       "draft": false,
       "date": "2026-12-06"
     },
