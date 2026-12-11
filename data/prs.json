@@ -2,6 +2,14 @@
   "merged": [
     {
       "repo": "apache/fineract-business-intelligence",
+      "number": 161,
+      "title": "feat(migration): whole-row checksum and source foreign-key pre-flight (#151)",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/161",
+      "draft": false,
+      "date": "2026-12-11"
+    },
+    {
+      "repo": "apache/fineract-business-intelligence",
       "number": 152,
       "title": "feat(migration): add MariaDB/MySQL to PostgreSQL migration scripts and guide (#151)",
       "url": "https://github.com/apache/fineract-business-intelligence/pull/152",
@@ -394,6 +402,14 @@
     }
   ],
   "open": [
+    {
+      "repo": "apache/fineract-business-intelligence",
+      "number": 163,
+      "title": "fix(migration): pre-flight against PostgreSQL's keys, one scan per tenant (#151)",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/163",
+      "draft": false,
+      "date": "2026-12-11"
+    },
     {
       "repo": "apache/fineract",
       "number": 7199,
