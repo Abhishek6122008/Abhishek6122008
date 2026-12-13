@@ -403,6 +403,22 @@
   ],
   "open": [
     {
+      "repo": "apache/fineract",
+      "number": 7363,
+      "title": "FINERACT-3382: Add Gradle tasks that generate the aggregated tenant and tenant store changelogs",
+      "url": "https://github.com/apache/fineract/pull/7363",
+      "draft": true,
+      "date": "2026-12-13"
+    },
+    {
+      "repo": "apache/fineract",
+      "number": 7362,
+      "title": "FINERACT-3381: Add release-1.17.0 markers for tenant and tenant store",
+      "url": "https://github.com/apache/fineract/pull/7362",
+      "draft": false,
+      "date": "2026-12-13"
+    },
+    {
       "repo": "apache/fineract-business-intelligence",
       "number": 163,
       "title": "fix(migration): pre-flight against PostgreSQL's keys, one scan per tenant (#151)",
