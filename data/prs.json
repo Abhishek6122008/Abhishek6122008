@@ -1,6 +1,14 @@
 {
   "merged": [
     {
+      "repo": "apache/fineract",
+      "number": 7063,
+      "title": "FINERACT-3335: Send webhooks for every command in the new command processing",
+      "url": "https://github.com/apache/fineract/pull/7063",
+      "draft": false,
+      "date": "2026-12-16"
+    },
+    {
       "repo": "apache/fineract-business-intelligence",
       "number": 161,
       "title": "feat(migration): whole-row checksum and source foreign-key pre-flight (#151)",
@@ -457,14 +465,6 @@
       "url": "https://github.com/Apicurio/apicurio-registry/pull/11572",
       "draft": false,
       "date": "2026-12-01"
-    },
-    {
-      "repo": "apache/fineract",
-      "number": 7063,
-      "title": "FINERACT-3335: Send webhooks for every command in the new command processing",
-      "url": "https://github.com/apache/fineract/pull/7063",
-      "draft": false,
-      "date": "2026-11-27"
     }
   ]
 }
