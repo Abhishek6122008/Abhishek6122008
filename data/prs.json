@@ -1,6 +1,22 @@
 {
   "merged": [
     {
+      "repo": "apache/fineract-business-intelligence",
+      "number": 169,
+      "title": "fix(controlplane): capture the heartbeat table so idle sources' slots move",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/169",
+      "draft": false,
+      "date": "2026-12-17"
+    },
+    {
+      "repo": "apache/fineract-business-intelligence",
+      "number": 163,
+      "title": "fix(migration): pre-flight against PostgreSQL's keys, one scan per tenant (#151)",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/163",
+      "draft": false,
+      "date": "2026-12-17"
+    },
+    {
       "repo": "apache/fineract",
       "number": 7063,
       "title": "FINERACT-3335: Send webhooks for every command in the new command processing",
@@ -412,14 +428,6 @@
   "open": [
     {
       "repo": "apache/fineract-business-intelligence",
-      "number": 169,
-      "title": "fix(controlplane): capture the heartbeat table so idle sources' slots move",
-      "url": "https://github.com/apache/fineract-business-intelligence/pull/169",
-      "draft": false,
-      "date": "2026-12-14"
-    },
-    {
-      "repo": "apache/fineract-business-intelligence",
       "number": 168,
       "title": "fix(sink): load every ownership row so skips carry the real epoch",
       "url": "https://github.com/apache/fineract-business-intelligence/pull/168",
@@ -441,14 +449,6 @@
       "url": "https://github.com/apache/fineract/pull/7362",
       "draft": false,
       "date": "2026-12-13"
-    },
-    {
-      "repo": "apache/fineract-business-intelligence",
-      "number": 163,
-      "title": "fix(migration): pre-flight against PostgreSQL's keys, one scan per tenant (#151)",
-      "url": "https://github.com/apache/fineract-business-intelligence/pull/163",
-      "draft": false,
-      "date": "2026-12-11"
     },
     {
       "repo": "apache/fineract",
