@@ -2,6 +2,14 @@
   "merged": [
     {
       "repo": "apache/fineract-business-intelligence",
+      "number": 168,
+      "title": "fix(sink): load every ownership row so skips carry the real epoch",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/168",
+      "draft": false,
+      "date": "2026-12-18"
+    },
+    {
+      "repo": "apache/fineract-business-intelligence",
       "number": 169,
       "title": "fix(controlplane): capture the heartbeat table so idle sources' slots move",
       "url": "https://github.com/apache/fineract-business-intelligence/pull/169",
@@ -428,11 +436,11 @@
   "open": [
     {
       "repo": "apache/fineract-business-intelligence",
-      "number": 168,
-      "title": "fix(sink): load every ownership row so skips carry the real epoch",
-      "url": "https://github.com/apache/fineract-business-intelligence/pull/168",
+      "number": 173,
+      "title": "Test offline MariaDB to PostgreSQL migration on Fineract 1.16.1 and develop",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/173",
       "draft": false,
-      "date": "2026-12-14"
+      "date": "2026-12-17"
     },
     {
       "repo": "apache/fineract",
