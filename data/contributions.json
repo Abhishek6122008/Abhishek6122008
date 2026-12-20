@@ -2,41 +2,6 @@
   "username": "Abhishek6122008",
   "days": [
     {
-      "date": "2025-12-14",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "level": 0,
-      "count": 0
-    },
-    {
       "date": "2025-12-21",
       "level": 0,
       "count": 0
@@ -1854,18 +1819,23 @@
     {
       "date": "2026-12-19",
       "level": 1,
-      "count": 8
+      "count": 9
+    },
+    {
+      "date": "2026-12-20",
+      "level": 1,
+      "count": 2
     }
   ],
   "stats": {
-    "total": 1327,
-    "current_streak": 70,
-    "longest_streak": 70,
+    "total": 1330,
+    "current_streak": 71,
+    "longest_streak": 71,
     "best_day": {
       "date": "2026-10-03",
       "count": 50
     },
-    "active_days": 183,
+    "active_days": 184,
     "busiest_weekday": "Saturday",
     "monthly": {
       "2025-12": 1,
@@ -1880,11 +1850,11 @@
       "2026-09": 72,
       "2026-10": 140,
       "2026-11": 265,
-      "2026-12": 356
+      "2026-12": 359
     },
     "range": [
-      "2025-12-14",
-      "2026-12-19"
+      "2025-12-21",
+      "2026-12-20"
     ]
   }
 }
