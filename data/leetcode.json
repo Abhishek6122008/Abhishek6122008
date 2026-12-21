@@ -1,10 +1,10 @@
 {
   "username": "Abhi_1905",
   "solved": {
-    "All": 399,
+    "All": 401,
     "Easy": 151,
-    "Medium": 195,
-    "Hard": 53
+    "Medium": 196,
+    "Hard": 54
   },
   "total": {
     "All": 4151,
@@ -14,10 +14,10 @@
   },
   "beats": {
     "Easy": 95.0,
-    "Medium": 93.46,
-    "Hard": 92.02
+    "Medium": 93.51,
+    "Hard": 92.22
   },
-  "ranking": 339671,
+  "ranking": 338378,
   "contest": {
     "rating": 1637.4659438232327,
     "attended": 12,
@@ -25,10 +25,11 @@
     "top_percentage": 20.04,
     "badge": null
   },
-  "current_streak": 7,
+  "current_streak": 9,
   "max_streak": 67,
-  "active_days": 199,
+  "active_days": 201,
   "badges": [
+    "200 Days Badge 2026",
     "100 Days Badge 2026",
     "50 Days Badge 2026",
     "Nov LeetCoding Challenge",
@@ -38,17 +39,17 @@
     "Jun LeetCoding Challenge"
   ],
   "languages": {
-    "Java": 387,
+    "Java": 389,
     "Python": 21,
     "Python3": 1
   },
   "top_tags": {
-    "Array": 231,
-    "String": 93,
+    "Array": 232,
+    "String": 94,
     "Math": 89,
     "Hash Table": 82,
     "Sorting": 61,
-    "Dynamic Programming": 55,
+    "Dynamic Programming": 56,
     "Two Pointers": 51,
     "Greedy": 45
   },
@@ -251,6 +252,8 @@
     "2026-12-16": 1,
     "2026-12-17": 2,
     "2026-12-18": 3,
-    "2026-12-19": 5
+    "2026-12-19": 5,
+    "2026-12-20": 2,
+    "2026-12-21": 1
   }
 }
