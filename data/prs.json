@@ -2,6 +2,22 @@
   "merged": [
     {
       "repo": "apache/fineract-business-intelligence",
+      "number": 174,
+      "title": "Test negative reconciliation cases and PostgreSQL-only foreign keys in migration CI",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/174",
+      "draft": false,
+      "date": "2026-12-22"
+    },
+    {
+      "repo": "apache/fineract-business-intelligence",
+      "number": 173,
+      "title": "Test offline MariaDB to PostgreSQL migration on Fineract 1.16.1 and develop",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/173",
+      "draft": false,
+      "date": "2026-12-22"
+    },
+    {
+      "repo": "apache/fineract-business-intelligence",
       "number": 168,
       "title": "fix(sink): load every ownership row so skips carry the real epoch",
       "url": "https://github.com/apache/fineract-business-intelligence/pull/168",
@@ -434,22 +450,6 @@
     }
   ],
   "open": [
-    {
-      "repo": "apache/fineract-business-intelligence",
-      "number": 174,
-      "title": "Test negative reconciliation cases and PostgreSQL-only foreign keys in migration CI",
-      "url": "https://github.com/apache/fineract-business-intelligence/pull/174",
-      "draft": false,
-      "date": "2026-12-18"
-    },
-    {
-      "repo": "apache/fineract-business-intelligence",
-      "number": 173,
-      "title": "Test offline MariaDB to PostgreSQL migration on Fineract 1.16.1 and develop",
-      "url": "https://github.com/apache/fineract-business-intelligence/pull/173",
-      "draft": false,
-      "date": "2026-12-17"
-    },
     {
       "repo": "apache/fineract",
       "number": 7363,
