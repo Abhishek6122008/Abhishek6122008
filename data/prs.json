@@ -451,6 +451,14 @@
   ],
   "open": [
     {
+      "repo": "apache/fineract-business-intelligence",
+      "number": 186,
+      "title": "ci: run weekly MySQL 8.4 migration against pinned Fineract develop",
+      "url": "https://github.com/apache/fineract-business-intelligence/pull/186",
+      "draft": false,
+      "date": "2026-12-25"
+    },
+    {
       "repo": "apache/fineract",
       "number": 7363,
       "title": "FINERACT-3382: Add Gradle tasks that generate the aggregated tenant and tenant store changelogs",
