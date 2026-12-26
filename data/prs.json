@@ -1,6 +1,14 @@
 {
   "merged": [
     {
+      "repo": "apache/fineract",
+      "number": 7565,
+      "title": "FINERACT-2968: Update setup-gradle to 6.5.0 in the shared build action",
+      "url": "https://github.com/apache/fineract/pull/7565",
+      "draft": false,
+      "date": "2026-12-26"
+    },
+    {
       "repo": "apache/fineract-business-intelligence",
       "number": 174,
       "title": "Test negative reconciliation cases and PostgreSQL-only foreign keys in migration CI",
