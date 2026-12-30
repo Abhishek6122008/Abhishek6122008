@@ -505,14 +505,6 @@
       "url": "https://github.com/apache/fineract/pull/7199",
       "draft": false,
       "date": "2026-12-06"
-    },
-    {
-      "repo": "Apicurio/apicurio-registry",
-      "number": 11572,
-      "title": "fix(graphql): track block strings correctly when finding #import lines",
-      "url": "https://github.com/Apicurio/apicurio-registry/pull/11572",
-      "draft": false,
-      "date": "2026-12-01"
     }
   ]
 }
